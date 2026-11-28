@@ -132,6 +132,12 @@
 
 <h2 style="margin: 18px 0 0; font-size: 24px; line-height: 1.25; font-weight: 500">The prediction, and the build</h2>
 <p style="margin: 0">If the agent learned to act on a schedule in simulation, it should act on a schedule in real life too. I hypothesized this before testing it, then built the hardware to check it: a chest ECG (an AD8232 with three pads) on an Arduino Nano ESP32, streaming 250 samples a second over USB to a local app. Each minute the app detects heartbeats with the Pan-Tompkins method, computes heart rate and heart-rate variability, and feeds the frozen agent. The agent’s chosen exercise plays as audio. Missing data is logged and never filled in.</p>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="display: grid; grid-template-columns: minmax(0, 16fr) minmax(0, 9fr); gap: 12px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 6px"><video autoplay muted loop playsinline preload="metadata" src="../../assets/video/rl-wiring-3x.mp4" aria-label="Sped-up clip of me wiring the ECG board and sensors at my desk" style="display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: #000000; border: 1.5px solid var(--line)"></video><span class="rl-note">Wiring the board · 3× speed</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><video autoplay muted loop playsinline preload="metadata" src="../../assets/video/rl-soldering-8x.mp4" aria-label="Sped-up clip of me soldering header pins at a lab bench" style="display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; background: #000000; border: 1.5px solid var(--line)"></video><span class="rl-note">Soldering the headers · 8× speed</span></div>
+</div>
+</figure>
 <p style="margin: 0">Before trusting it, I checked heart rate against an Apple Watch and a manual pulse count: within 5 beats per minute in 4 of 4 rests. The sweat sensor failed its check and later broke, so the sessions ran on heart signals alone.</p>
 
 <h2 style="margin: 18px 0 0; font-size: 24px; line-height: 1.25; font-weight: 500">The test on me</h2>
